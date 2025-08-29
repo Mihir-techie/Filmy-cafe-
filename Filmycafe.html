@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe</title>
+    <style>
+        body{
+            background-image: url("https://i.pinimg.com/1200x/bd/de/a0/bddea0e4dbe2f7a9cffa8cab5194cb74.jpg");
+            background-size: cover;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            padding: 20px;
+
+            
+        }
+        h1{
+            text-shadow: 10px 10px 20px rgba(red, green, blue, alpha);
+            background-color: black;
+            padding: 20px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+
+        }
+        nav ul{
+            list-style: circle;
+            padding: 10px;
+            background-color: radial-gradient(circle ,rgba(red,pink));
+            display: flex;
+            justify-content: center;
+            gap:30px;   
+
+            
+        }
+        
+        nav ul li a {
+      text-decoration: none;
+      color: gold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: peru;
+      text-decoration: underline;
+    }
+        nav ul li a:hover{
+            color:rgb(191, 63, 205);
+            text-decoration: underline;
+
+            
+        }
+        .grid-class{
+            display: grid;
+            grid-template-columns: max-content;
+            grid-template-rows: max-content;
+            gap:20px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            
+        }
+        .card{
+            background-color: rgb(11, 43, 70);
+            border-radius: 10px;
+            padding:20px;
+            box-shadow: 10px 10px 20px rgba(blue ,purple);
+            width: 250px;
+            text-align: center;
+            color:blanchedalmond;
+
+        }
+        .card img{
+            border-radius: 20px;
+            box-shadow: 20px 20px 40px rgba(blue,white);
+            transition-duration: calc(0.3s);
+
+
+        }
+        .card img:hover{
+            transform: scale(1.1);
+            box-shadow: 30px 30px 60px rgba(black,white);
+            padding-bottom: 1px;
+            padding-top: 1px;
+            padding-left: 1px;
+            padding-right: 1px;
+            transition-duration: 0.3s;
+            background-color: black;
+
+        }
+        select{
+            width: 200px;
+            padding:10px;
+            border-radius: 30px;
+            border: 10px solid rgba(red,pink);
+            box-shadow: 10px 10px 20px rgba(silver,gold green, blue, alpha);
+            background-color: antiquewhite;
+            color: violet;
+            font-size: Large;
+            font-weight: bold;
+            margin: 10px;
+            text-align: center;
+            text-shadow: 20px 20px 40px rgba(black,white);
+            heartbeat: 1s;
+            transition-duration: 2.1s;
+            cursor: pointer;
+
+        }
+        select:hover{
+            background-color: rgb(purple, pink);
+            color: white;
+            box-shadow: 20px 20px 40px rgba(black,white);
+            transform: scale(1.5);
+            transform-duration: 1.3s;
+            text-shadow: 10px 10px 20px rgba(black,white);
+
+        }
+        option{
+            background-color: blanchedalmond;
+            color: black;
+            font_size: Large;
+            font-weight: bold;
+            text-shadow: 10px 10px 20px rgba(black,white);
+            padding: 10px;
+            border-radius: 20px;
+            box-shadow: 10px 10px 20px rgba(blue,white);
+            transform-duration: 0.5s;
+            
+        }
+
+    
+         
+
+    </style>
+</head>
+
+<body>
+    <h1>Filmy Cafe Menu</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Order</a></li>
+
+
+
+        </ul>
+    </nav>
+    <section class="grid-class">
+        <div class="card">
+            <h2>🥐croissant</h2>
+            <p>price:70</p>
+            <p>A Perfect Start for your Day</p>
+            <img src="https://i.pinimg.com/736x/c2/0c/87/c20c872e616a8f4ca947ff2237a01d58.jpg" alt="Croissant" width="190" height="150">
+        </div>
+        <div class="card">
+            <h2>🍔Cheese Burger</h2>
+            <p>price:80</p>
+            <p>Wanna have some Bites</p>
+            <img src="https://i.pinimg.com/736x/aa/9c/81/aa9c81028368540b2a2c832547804026.jpg" alt="Cheese burger" width="190" height="150">
+
+
+        </div>
+        <div class="card">
+            <h2>☕latte</h2>
+            <P>price:60</P>
+            <p>Can uplift your mood</p>
+            <img src="https://i.pinimg.com/1200x/bd/de/a0/bddea0e4dbe2f7a9cffa8cab5194cb74.jpg" alt="Latte" width="190" height="150">
+
+                </div>
+
+    </section>
+    
+
+    
+</body>
+</html>
